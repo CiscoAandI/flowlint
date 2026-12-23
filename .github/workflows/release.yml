@@ -10,17 +10,17 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Setup Node.js environment
-        uses: actions/setup-node@v2.4.0
+        uses: actions/setup-node@25316bbc1f10ac9d8798711f44914b1cf3c4e954 # v2.4.0
         with:
           node-version: 15.14.0
       - uses: actions/checkout@master
-      - uses: actions/cache@v2.1.6
+      - uses: actions/cache@c64c572235d810460d0d6876e9c705ad5002b353 # v2.1.6
         id: save-deps
         with:
           path: "**/node_modules"
           key: ${{ runner.os }}-build-${{ env.cache-name }}-${{ hashFiles('**/package.json') }}
       - name: Build and publish Docker Image to GitHub Packages Registry
-        uses: VaultVulp/gp-docker-action@1.2.0
+        uses: VaultVulp/gp-docker-action@b8ac9b4d59c6a2d159c03966844527e583866b04 # 1.2.0
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           extract-git-tag: true

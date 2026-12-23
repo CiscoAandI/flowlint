@@ -7,11 +7,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Setup Node.js environment
-        uses: actions/setup-node@v2.4.0
+        uses: actions/setup-node@25316bbc1f10ac9d8798711f44914b1cf3c4e954 # v2.4.0
         with:
           node-version: 15.14.0
       - uses: actions/checkout@master
-      - uses: actions/cache@v2.1.6
+      - uses: actions/cache@c64c572235d810460d0d6876e9c705ad5002b353 # v2.1.6
         id: save-deps
         with:
           path: "**/node_modules"
@@ -25,15 +25,15 @@ jobs:
     needs: setup
     runs-on: ubuntu-latest
     steps:
-      - uses: szenius/set-timezone@v1.0
+      - uses: szenius/set-timezone@dd47655c84241eec2ffa0a855959c16c0920c3c4 # v1.0
         with:
           timezoneLinux: "America/New_York"
       - name: Setup Node.js environment
-        uses: actions/setup-node@v2.4.0
+        uses: actions/setup-node@25316bbc1f10ac9d8798711f44914b1cf3c4e954 # v2.4.0
         with:
           node-version: 15.14.0
       - uses: actions/checkout@master
-      - uses: actions/cache@v2.1.6
+      - uses: actions/cache@c64c572235d810460d0d6876e9c705ad5002b353 # v2.1.6
         id: save-deps
         with:
           path: "**/node_modules"
